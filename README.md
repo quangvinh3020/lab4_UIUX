@@ -307,83 +307,13 @@ Tạo prototype tương tác
 6. **Đơn Giản** - Thiết kế sạch sẽ, tối thiểu mà không rối loạn
 
 ---
+<img width="1859" height="932" alt="image" src="https://github.com/user-attachments/assets/ad260fbf-179a-47fe-bde1-1e13aa214f8b" />
 
-## 🚀 Các Bước Tiếp Theo
+<img width="1918" height="940" alt="image" src="https://github.com/user-attachments/assets/3caab4a7-3aed-4254-b78b-f14083f05290" />
+<img width="1798" height="885" alt="image" src="https://github.com/user-attachments/assets/5b7dc155-0640-4a45-97ae-99e5126219be" />
+<img width="1741" height="938" alt="image" src="https://github.com/user-attachments/assets/7fa795d2-6f14-4681-9d1a-8183d7528717" />
+<img width="1719" height="891" alt="image" src="https://github.com/user-attachments/assets/6d63abf6-16ac-4e13-91b4-4f50247f4859" />
+<img width="1681" height="902" alt="image" src="https://github.com/user-attachments/assets/ffc3b26b-1319-4c55-b498-8989c29b1035" />
 
-1. **Hoàn Thành Wireframe Figma** - Xây dựng cả ba trang
-2. **Tạo Thư Viện Component** - Ghi chép component chính và biến thể
-3. **Thiết Kế Mockup Độ Trung Thực Cao** - Thêm chi tiết và tinh chỉnh trực quan
-4. **Xây Dựng Prototype** - Kết nối các trang với tương tác
-5. **Thu Thập Phản Hồi** - Kiểm tra người dùng và xem xét bên liên quan
-6. **Lặp Lại** - Tinh chỉnh dựa trên phản hồi
-7. **Bàn Giao cho Phát Triển** - Chuẩn bị thông số kỹ thuật cho nhà phát triển
 
----
 
-## 📚 Tài Nguyên
-
-### Công Cụ Thiết Kế
-- **Figma:** https://www.figma.com
-- **Adobe Creative Cloud:** https://www.adobe.com
-- **Unsplash (Hình Ảnh):** https://unsplash.com
-- **Pexels (Hình Ảnh):** https://www.pexels.com
-
-### Tài Nguyên Học Tập
-- **Design Systems:** https://www.designsystems.com/
-- **Web.dev Design:** https://web.dev/design/
-- **Nielsen Norman Group:** https://www.nngroup.com/articles/
-- **Awwwards - Web Design:** https://www.awwwards.com/
-
-### Công Cụ Tối Ưu Hóa
-- **TinyJPG:** https://tinyjpg.com
-- **Squoosh:** https://squoosh.app
-- **caniuse.com:** https://caniuse.com
-
----
-
-## 👥 Nhóm
-
-**Vai Trò:** Nhà Thiết Kế UX/UI  
-**Trưởng Dự Án:** Nhóm Thiết Kế  
-**Ngày Bắt Đầu:** 2024
-
----
-
-## 📝 Ghi Chú
-
-- Tất cả hình ảnh được tối ưu hóa cho web (72 DPI)
-- Thư viện component được thiết kế cho khả năng mở rộng
-- Hệ thống thiết kế tuân theo hướng dẫn khả năng tiếp cận WCAG
-- Wireframe không phụ thuộc vào thiết bị, có thể tái sử dụng trên các dự án
-
----
-
-## 📞 Hỗ Trợ & Câu Hỏi
-
-Để được trả lời các câu hỏi về hệ thống thiết kế hoặc dự án:
-1. Xem xét Style Guide (style-guide/index.html)
-2. Kiểm tra thông số kỹ thuật component
-3. Tham khảo tài liệu wireframe
-
----
-
-## 📄 Giấy Phép
-
-Dự án này được tạo cho mục đích giáo dục và thương mại.  
-Các tài sản thiết kế được tạo trong dự án này.
-
----
-
-**Cập Nhật Lần Cuối:** Tháng 4 năm 2024  
-**Trạng Thái:** Phát Triển Tích Cực
-
----
-
-### Liên Kết Nhanh
-
-- 📖 [Xem Style Guide](style-guide/index.html)
-- 📐 [Thông Số Wireframe](wireframes/WIREFRAME_SPECIFICATIONS.md)
-- 🧩 [Thông Số Component](components/COMPONENT_SPECIFICATIONS.md)
-- 🖼️ [Hướng Dẫn Hình Ảnh](assets/PHOTOSHOP_IMAGE_PROCESSING.md)
-- 🎨 [Dự Án Figma](https://www.figma.com) (Cần Tạo)
-- 📋 [Danh Sách Kiểm Tra](COMPLETION_CHECKLIST.md)
